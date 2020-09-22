@@ -4,6 +4,7 @@ For this example, we will use the same data as for the [Quandenser+Triqler pipel
 
 - [Simsalabim](https://github.com/matthewthe/simsalabim): [Installation guide](Installation-guide)
 - [Dinosaur](https://github.com/fickludd/dinosaur): [Download](https://github.com/fickludd/dinosaur/releases)
+- Java >= 1.8: [Java installation instructions](https://java.com/en/download/help/download_options.xml)
 - Crux toolkit: [Download](http://crux.ms/download.html)
   - [Windows install](http://crux.ms/tutorials/install.html#WINDOWS) (depending on the Crux version you might need to install the Visual C++ 2013/2017 runtime libraries, but no need to install Thermo MSFileReader)
   - [OS X install](http://crux.ms/tutorials/install.html#OSX)
