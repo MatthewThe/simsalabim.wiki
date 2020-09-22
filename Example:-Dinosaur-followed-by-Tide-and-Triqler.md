@@ -76,6 +76,6 @@ To run this example, follow the steps below:
 
 ## About the dataset
 
-The dataset features spiked-in recombinant protein fragments (PrESTs) from the Human Proteome Atlas project in a background of E. Coli. There are 3 different samples, one with only poolA proteins, one with only poolB proteins and one with both poolA and poolB proteins. Each of the samples was run with 3 technical replicates, e.g. A1, A2 and A3. Note that the file naming does not correspond to the pool naming (`A<x>.mzML` -> poolB; `B<x>.mzML` -> poolA; `C<x>.mzML` -> poolA+poolB).
+The dataset features spiked-in recombinant protein fragments (PrESTs) from the Human Proteome Atlas project in a background of E. Coli. There are 3 different samples, one with only poolA proteins, one with only poolB proteins and one with both poolA and poolB proteins. Each of the samples was run with 3 technical replicates, e.g. A1, A2 and A3. Note that the file naming does not correspond to the pool naming (`A<x>.mzML` -> poolA+poolB; `B<x>.mzML` -> poolB; `C<x>.mzML` -> poolA).
 
 The dataset is described here in more detail: https://doi.org/10.1021/acs.jproteome.7b00899
