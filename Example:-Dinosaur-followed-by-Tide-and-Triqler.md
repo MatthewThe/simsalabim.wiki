@@ -2,15 +2,15 @@ For this example, we will use the same data as for the [Quandenser+Triqler pipel
 
 ## Prerequisites
 
-- [Simsalabim](https://github.com/matthewthe/simsalabim): [Installation guide](Installation-guide)
+- Python 2 or 3: [Download and install stand alone Python](https://www.python.org/downloads/) or [Download and install Anaconda](https://www.anaconda.com/distribution/#download-section)
+- [Simsalabim](https://github.com/matthewthe/simsalabim): Install by running `pip install simsalabim` (for Anaconda, first [install pip](https://anaconda.org/anaconda/pip))
 - [Dinosaur](https://github.com/fickludd/dinosaur): [Download](https://github.com/fickludd/dinosaur/releases)
 - Java >= 1.8: [Java installation instructions](https://java.com/en/download/help/download_options.xml)
 - Crux toolkit: [Download](http://crux.ms/download.html)
   - [Windows install](http://crux.ms/tutorials/install.html#WINDOWS) (depending on the Crux version you might need to install the Visual C++ 2013/2017 runtime libraries, but no need to install Thermo MSFileReader)
   - [OS X install](http://crux.ms/tutorials/install.html#OSX)
   - [Linux install](http://crux.ms/tutorials/install.html)
-- Python 2 or 3: [Download and install stand alone Python](https://www.python.org/downloads/) or [Download and install Anaconda](https://www.anaconda.com/distribution/#download-section)
-- [Triqler](https://github.com/statisticalbiotechnology/triqler): Install by running `pip install triqler` (for Anaconda, first [install pip](https://anaconda.org/anaconda/pip))
+- [Triqler](https://github.com/statisticalbiotechnology/triqler): Install by running `pip install triqler`
 
 ## Run example (Windows)
 
